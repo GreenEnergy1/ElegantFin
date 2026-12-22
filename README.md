@@ -481,3 +481,20 @@ This is a hobby project. If it helped you, your support really means a lot.
 ### 🙏 Feedback Appreciated
 
 Please use the right template when creating an [issue](https://github.com/lscambo13/ElegantFin/issues/new/choose) to [report bugs](https://github.com/lscambo13/ElegantFin/issues/new?template=bug_report.md) or [provide suggestions](https://github.com/lscambo13/ElegantFin/issues/new?template=feature_request.md).
+
+
+---
+
+## 🌲 Forest Green colourway (GreenEnergy1)
+
+This fork includes an optional Forest Green palette layered over the original ElegantFin theme. The upstream layout and components are retained; only the colour tokens are overridden.
+
+For Jellyfin, paste this into **Dashboard → Branding → Custom CSS** (or **User Settings → Display → Custom CSS**):
+
+```css
+@import url("https://cdn.jsdelivr.net/gh/GreenEnergy1/ElegantFin@main/Theme/ForestGreen.css");
+```
+
+**Jellyfin 12 note:** Set **User Settings → Display → Display Mode** to **Desktop (Legacy)** on desktop or **Mobile (Legacy)** on mobile. The newer non-legacy interface is not yet fully supported by ElegantFin.
+
+To switch back, remove the import from Custom CSS and refresh the client.
