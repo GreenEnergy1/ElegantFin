@@ -1,0 +1,86 @@
+/* ElegantFin — Forest Green colourway
+   Original theme by lscambo13. Palette overrides by GreenEnergy1.
+   Keep the upstream theme intact; this file only changes its colour tokens. */
+
+@import url("https://cdn.jsdelivr.net/gh/GreenEnergy1/ElegantFin@main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css");
+
+:root {
+  --darkerGradientPoint: #0b1510;
+  --darkerGradientPointAlpha: rgba(11, 21, 16, .88);
+  --lighterGradientPoint: #14251b;
+  --lighterGradientPointAlpha: rgba(20, 37, 27, .88);
+  --gradientPointAlpha: rgba(20, 37, 27, .34);
+  --headerColor: rgba(19, 36, 26, .84);
+  --drawerColor: rgba(15, 30, 21, .94);
+  --borderColor: #385844;
+  --darkerBorderColor: #263d2e;
+  --lighterBorderColor: rgba(190, 224, 197, .20);
+  --selectorBackgroundColor: #203b2a;
+  --selectorBackgroundColorAlpha: rgba(32, 59, 42, .58);
+  --textColor: #e1eee4;
+  --dimTextColor: #a8bdae;
+  --fullContrastColor: #fff;
+  --zeroContrastColor: #050b07;
+  --accentColor: #367a4d;
+  --accentHoverColor: #4a9662;
+  --semiTransparentAccentColor: rgba(119, 183, 133, .18);
+  --btnMiniPlayColor: #347c4c;
+  --btnMiniPlayBorderColor: #58a66f;
+  --btnSubmitColor: #28633d;
+  --btnSubmitBorderColor: #4a9662;
+  --checkboxCheckedBgColor: #367a4d;
+  --highlightOutlineColor: #78b987;
+  --hoverBackgroundColor: #e1eee4;
+  --hoverTabBackgroundColor: rgba(225, 238, 228, .92);
+  --activeBackgroundColor: rgba(119, 183, 133, .2);
+  --activeTextColor: #fff;
+  --cardHoverBorderColor: #8fc99a;
+  --tableBodyColor: #17291d;
+  --backgroundGradient: linear-gradient(0deg, var(--darkerGradientPoint) 35%, var(--lighterGradientPoint));
+  --cardBackgroundGradient: linear-gradient(0deg, var(--darkerGradientPoint), 25%, var(--lighterGradientPoint));
+  --headerColorGradient: linear-gradient(180deg, rgba(19, 36, 26, .96) 30%, 55%, transparent 90%);
+  --headerColorGradientAlt: linear-gradient(180deg, #13241a, 70%, transparent);
+}
+
+:root[data-theme=light] {
+  --darkerGradientPoint: #edf4ee;
+  --darkerGradientPointAlpha: rgba(237, 244, 238, .9);
+  --lighterGradientPoint: #f8fbf8;
+  --lighterGradientPointAlpha: rgba(248, 251, 248, .92);
+  --headerColor: rgba(235, 244, 237, .88);
+  --drawerColor: rgba(241, 248, 242, .96);
+  --borderColor: #b3cbb8;
+  --darkerBorderColor: #c7d9ca;
+  --lighterBorderColor: rgba(25, 65, 37, .18);
+  --selectorBackgroundColor: #fff;
+  --selectorBackgroundColorAlpha: rgba(222, 237, 225, .72);
+  --textColor: #203528;
+  --dimTextColor: #536b5a;
+  --fullContrastColor: #102117;
+  --zeroContrastColor: #fff;
+  --accentColor: #286b40;
+  --accentHoverColor: #367e50;
+  --semiTransparentAccentColor: rgba(40, 107, 64, .14);
+  --btnMiniPlayColor: #347c4c;
+  --btnMiniPlayBorderColor: #286b40;
+  --btnSubmitColor: #286b40;
+  --btnSubmitBorderColor: #367e50;
+  --checkboxCheckedBgColor: #367e50;
+  --highlightOutlineColor: #286b40;
+  --hoverBackgroundColor: #367e50;
+  --hoverTabBackgroundColor: #367e50;
+  --activeBackgroundColor: #367e50;
+  --activeTextColor: #fff;
+  --cardHoverBorderColor: #367e50;
+  --tableBodyColor: #fff;
+  --backgroundGradient: var(--lighterGradientPoint);
+  --headerColorGradient: linear-gradient(180deg, rgba(235, 244, 237, .96) 30%, 55%, transparent 90%);
+  --headerColorGradientAlt: linear-gradient(180deg, #ebf4ed, 70%, transparent);
+}
+
+/* Keep focus states visible against the darker green surfaces. */
+.emby-button.show-focus:focus,
+.emby-tabs .emby-button.show-focus:focus,
+.paper-icon-button-light.show-focus:focus {
+  outline: 2px solid var(--highlightOutlineColor);
+}
